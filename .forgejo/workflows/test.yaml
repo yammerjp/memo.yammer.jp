@@ -3,18 +3,26 @@ name: Test
 
 # Forgejo 上の PR のテスト(GitHub 側の firebase-hosting-pull-request.yml と同じ内容)。
 # .forgejo/workflows があるので、.github/workflows は Forgejo では実行されない。
-# 公開は、GitHub へミラーされた master への push で GitHub 側(.github/workflows/deploy.yml)が行う。
+# 公開は、GitHub へミラーされた master への push で GitHub 側(.github/workflows/deploy.yml)が行う。homelab の ci-trusted は使わない。
+#
+# runner は特権なしの label rootless-node(homelab の docs/20261127-untrusted-ci.md の D): 像 yammerjp/ci-node(node 26)の中で
+# 手順が直に走る。container:・services:・docker run は使えない。npm はクラスタの中の取り次ぎ(ci-mirror)から取る。DB は使わない。
 on:
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
-    runs-on: self-hosted
-    container:
-      image: containers.homelab.yammer.jp/yammerjp/ci:1
+    runs-on: rootless-node
     env:
       CI_TOKEN: ${{ github.token }}
       CI_MAIN_BRANCH: master
     steps:
       - run: ci-checkout --depth 0 # build:post-history が git の履歴を読む
-      - run: npm ci && npm run test:astro
+      - run: npm ci --no-audit --no-fund && npm run test:astro
