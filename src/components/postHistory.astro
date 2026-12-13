@@ -12,9 +12,14 @@ const { history } = Astro.props as { history: PostHistoryType | undefined }
       .sort((a, b) => (a.date > b.date ? 1 : -1))
       .map(({ date, hash, message }) => (
         <div>
-          <a href={`https://github.com/yammerjp/memo.yammer.jp/commit/${hash}`} target="_blank" rel="noreferrer">
-            {iso8601toDisplayStr(date)}
-          </a>
+          {/^[0-9a-f]{40}$/.test(hash) ? (
+            <a href={`https://github.com/yammerjp/memo.yammer.jp/commit/${hash}`} target="_blank" rel="noreferrer">
+              {iso8601toDisplayStr(date)}
+            </a>
+          ) : (
+            // Hatamoto の版(v1, v2...)。管理画面は非公開の場所なので、リンクは付けない
+            <span>{iso8601toDisplayStr(date)}</span>
+          )}
           ...
           <span class="commit-message">{message}</span>
         </div>

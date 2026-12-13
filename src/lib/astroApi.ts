@@ -39,7 +39,9 @@ const postEntryToPost = async (entry: PostEntry, fields: string[] = []): Promise
     ...(fields.includes('html') && { html: await markdownToHtml(body) }),
     ...(fields.includes('tags') && { tags: entry.data.tags ?? [] }),
     ...(fields.includes('description') && { description }),
-    ...(fields.includes('history') && { history: await getHistoryForContentPath('posts', entry.id, basePath) }),
+    ...(fields.includes('history') && {
+      history: entry.data.history ?? (await getHistoryForContentPath('posts', entry.id, basePath)),
+    }),
     ...(fields.includes('ogImage') && { ogImage: entry.data.ogImage || OgImageUrlInText(title) }),
   }
 }
