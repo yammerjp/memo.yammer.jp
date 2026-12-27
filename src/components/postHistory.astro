@@ -17,7 +17,7 @@ const { history } = Astro.props as { history: PostHistoryType | undefined }
               {iso8601toDisplayStr(date)}
             </a>
           ) : (
-            // Hatamoto の版(v1, v2...)。管理画面は非公開の場所なので、リンクは付けない
+            // CMS の版(git のハッシュでないもの)。管理画面は ZTL の中なので、リンクは付けない
             <span>{iso8601toDisplayStr(date)}</span>
           )}
           ...
