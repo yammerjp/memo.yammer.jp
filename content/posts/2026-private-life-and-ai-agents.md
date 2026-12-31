@@ -45,13 +45,13 @@ Forgejoの一時トークンを払い出すため、[Octo STS](https://github.co
 
 Blinkというターミナルアプリを長らく使っていたのだが、最近はOvisというアプリがTUIをラップしてくれ、アプリを切り替えてもセッションを閉じずに、Claude Codeを触りやすくしてくれて助かっている。
 
-### 秘匿情報はSealDropでわたす
+### 秘匿情報はsealdropでわたす
 
-時々なんらかのAPIトークンなどの秘匿情報を渡さなきゃいけない時もあり、最初はVimでファイルに書いてClaude Codeに中身を見ずに操作させていたのだがだいぶ面倒なので、[SealDrop](https://github.com/yammerjp/sealdrop)というアプリを作った。
+時々なんらかのAPIトークンなどの秘匿情報を渡さなきゃいけない時もあり、最初はVimでファイルに書いてClaude Codeに中身を見ずに操作させていたのだがだいぶ面倒なので、[sealdrop](https://github.com/yammerjp/sealdrop)というアプリを作った。
 
 スマホのブラウザの中で公開鍵を元に暗号化し、それをサーバーに送ってSealed Secretとしてクラスタに登録するPull RequestをつくることができるWebアプリだ。クラスタの中で復号されるまでは秘匿情報を漏れ出さずにできるので、スマホからクラスタ管理するにあたり隙間を埋めるので助かっている。
 
-![SealDropで秘匿情報を入れる画面と、Pull Requestができたあとの画面](/assets/posts/2026-sealdrop.png)
+![sealdropで秘匿情報を入れる画面と、Pull Requestができたあとの画面](/assets/posts/2026-sealdrop.png)
 
 (画面のデータは架空のもの)
 
