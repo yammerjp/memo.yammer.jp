@@ -131,7 +131,7 @@ NanoC6をBluetoothプロキシにして、体組成計に乗ったりしなが�
 
 [mf-dashboard](https://github.com/hiroppy/mf-dashboard)を参考にマネーフォワードMEの過去情報を取り出してダッシュボードを作ったりしてみていたが、結局マネフォ上で全然仕分けができていないのでいかんなということで、生活費の管理などをやり直すことにした。
 
-Plain Text Accountingを(AIが)やってみようということで、さきの記録の他、各種銀行や証券口座やカードの記録、メールから辿れる過去のECの買い物などを全部持ってきてAIに仕分けをさせるなどして、いまは[beancount](https://github.com/beancount/beancount)で記録を取るようにしている。
+Plain Text Accountingに興味があったのでAIにやらせてみようということで、さきの記録の他、各種銀行や証券口座やカードの記録、メールから辿れる過去のECの買い物などを全部持ってきてAIに仕分けをさせるなどして、いまは[beancount](https://github.com/beancount/beancount)で記録を取るようにしている。
 
 いまはマネーフォワードMEではなくマネーツリーを使っていて、これのMCPで各口座の使用状況はClaudeが掴めるようになっている。あとはGmailの内容と、Immichに残るレシートの写真から一定は勝手につけてくれるようになっている。
 
