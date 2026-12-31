@@ -90,7 +90,8 @@ Home AssistantはMCPがあってClaude Codeから操作するのを試してみ�
 ### メモと日記もクラスタでやる
 
 ここ数年、X (Twitter) のかわりにマイクロブログとしてmemosをVPSに置いていたのだが、これもクラスタの中に移動した。10月にセキュリティ対応に追われたあと、VPSを公開するのはやってられんなとなったのがきっかけ。書き込むのは自分だけなので、動的なWebアプリを公開する必要がなかったのだ。クラスタの中において、投稿をフックにAstroのSSGでページを生成させて、インターネットからはCloudFront + S3だけが見えるように変えた。
-プライベート日記は今年の初めに作ったghjournalというアプリで毎日書いていたのだが、これもクラスタ内のWebアプリを作ってそちらに移動。Apple Developer Programの更新を止めるためにReact NativeからPWAのReact + HonoのWebアプリにつくりなおしたのだが、当のApple Developer Programの方は更新するか今も迷っている。
+
+プライベート日記は今年の初めに作った[ghjournal](https://apps.apple.com/jp/app/ghjournal/id6757359499)というアプリで毎日書いていたのだが、これもクラスタ内のWebアプリを作ってそちらに移動。Apple Developer Programの更新を止めるためにReact NativeからPWAのReact + HonoのWebアプリにつくりなおしたのだが、当のApple Developer Programの方は更新するか今も迷っている。
 
 ### 家計簿はbeancountでPlain Text Accounting
 
