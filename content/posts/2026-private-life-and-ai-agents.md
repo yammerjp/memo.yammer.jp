@@ -41,7 +41,7 @@ k3sクラスタを支える物理構成は今年の中で何度か変わって�
 Blinkというターミナルアプリを長らく使っていたのだが、最近はOvisというアプリがTUIをラップしてくれ、アプリを切り替えてもセッションを閉じずに、Claude Codeを触りやすくしてくれて助かっている。
 ### 秘匿情報はSealDropでわたす
 
-時々なんらかのAPIトークンなどの秘匿情報を渡さなきゃいけない時もあり、最初はVimでファイルに書いてClaude Codeに中身を見ずに操作させていたのだがだいぶ面倒なので、SealDropというアプリを作った。スマホのブラウザの中で公開鍵を元に暗号化し、それをサーバーに送ってSealed Secretとしてクラスタに登録するPull RequestをつくることができるWebアプリだ。クラスタの中で復号されるまでは秘匿情報を漏れ出さずにできるので、スマホからクラスタ管理するにあたり隙間を埋めるので助かっている。
+時々なんらかのAPIトークンなどの秘匿情報を渡さなきゃいけない時もあり、最初はVimでファイルに書いてClaude Codeに中身を見ずに操作させていたのだがだいぶ面倒なので、[SealDrop](https://github.com/yammerjp/sealdrop)というアプリを作った。スマホのブラウザの中で公開鍵を元に暗号化し、それをサーバーに送ってSealed Secretとしてクラスタに登録するPull RequestをつくることができるWebアプリだ。クラスタの中で復号されるまでは秘匿情報を漏れ出さずにできるので、スマホからクラスタ管理するにあたり隙間を埋めるので助かっている。
 
 ### 毎日の作業はShoninBoxで承認
 
@@ -107,8 +107,8 @@ Plain Text Accountingを(AIが)やってみようということで、さきの�
 
 PTAに触発されたのはこの辺りがきっかけだったと思う。
 
-- https://blog.yugui.jp/entry/2026/05/09/121739
-- https://natsukium.com/posts/2026-05-06-beancount/
+- [Beancountによるテキストベース家計簿 - 辺境の日々 (旧:世界線航跡蔵)](https://blog.yugui.jp/entry/2026/05/09/121739)
+- [beancountでplain text accounting (PTA)に入門した - substituter](https://natsukium.com/posts/2026-05-06-beancount/)
 
 ### 食事の記録はカメラロールをベースに
 
@@ -132,8 +132,8 @@ RSSフィードが便利なのは頭ではわかっているが生活に馴染�
 
 フィードリーダーの作成にあたり参考にしたのはこの辺り
 
-- https://secon.dev/entry/2026/11/12/220000-my-own-feed-reader/
-- https://efcl.info/2026/11/07/irodr-2/
+- [自作フィードリーダーを作った - A Day in the Life](https://secon.dev/entry/2026/11/12/220000-my-own-feed-reader/)
+- [LDRライクなRSSリーダのIrodrをReact 19 + Vite+で書き直して、iPhone Duoにも対応した - Web Scratch](https://efcl.info/2026/11/07/irodr-2/)
 
 
 ## おわりに
